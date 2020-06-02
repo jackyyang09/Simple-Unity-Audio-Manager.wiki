@@ -1,5 +1,5 @@
 # Downloading the Package
-If you haven't already, you can download the latest package by going to the [releases](https://github.com/jackyyang09/Simple-Unity-Audio-Manager/releases) page and finding the attached `.unitypackage` file the bottom of the latest post.
+If you haven't already, you can download the latest package by going to the [releases](https://github.com/jackyyang09/Simple-Unity-Audio-Manager/releases) page and finding the attached `.unitypackage` file at the bottom of the latest post.
 
 ![](https://github.com/jackyyang09/Simple-Unity-Audio-Manager/blob/Media/Media/Installation/installation01.png)
 
