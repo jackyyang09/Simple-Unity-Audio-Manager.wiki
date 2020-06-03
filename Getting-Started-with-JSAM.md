@@ -30,4 +30,4 @@ You can go ahead and add a few more sounds in if you like. But to have AudioMana
 
 ![](https://github.com/jackyyang09/Simple-Unity-Audio-Manager/blob/Media/Media/Get%20Started/gettingstarted06.gif)
 
-You can learn more about playing your sound on the next page!
+To continue learning about JSAM, read up on [Playing Your Sounds](https://github.com/jackyyang09/Simple-Unity-Audio-Manager/wiki/Playing-Your-Sounds)
