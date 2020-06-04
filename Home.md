@@ -2,6 +2,8 @@ Welcome to the Jacky's Simple Audio Manager wiki! Check the sidebar to learn how
 
 Fun Fact: JSAM is pronounced "jay-sam".
 
+Disclaimer: This wiki contains information on how to use AudioManager version 2 and later. AudioManager 1.4.1 and before is now considered deprecated and support for it will be ended.
+
 This "wiki" will be updated with more guides and how-tos over time. Otherwise, feel free to explore the Example projects included with AudioManager! Every public function in AudioManager is documented too, not to mention each component even displays a help guide in the inspector.
 
 _please understand_
